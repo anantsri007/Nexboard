@@ -1,0 +1,80 @@
+.orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.orders-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.order-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.order-tabs .btn {
+  border-radius: 20px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.table-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-top: 1px solid #e9ecef;
+}
+
+.content.dark .table-footer {
+  border-color: #444;
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-select {
+  padding: 4px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  margin: 0 5px;
+}
+
+.content.dark .form-select {
+  background: #3d3d3d;
+  border-color: #555;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .orders-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+  
+  .orders-actions {
+    flex-wrap: wrap;
+  }
+  
+  .order-tabs {
+    flex-wrap: wrap;
+  }
+  
+  .table-footer {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
